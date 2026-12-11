@@ -11,6 +11,9 @@ tags={
 	"Map"
 	"Military"
 }
+dependencies={
+	"Rise of Nations: Holy Expansion"
+}
 name="Rise of Nations [Beta]"
 picture="Rise_of_Nations.gif"
 replace_path="common/ai_focuses"
@@ -43,5 +46,5 @@ replace_path="history/states"
 replace_path="history/units"
 replace_path="map/strategicregions"
 replace_path="portraits"
-supported_version="1.19.*"
+supported_version="1.20.*"
 remote_file_id="2026448968"
